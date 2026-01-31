@@ -1,0 +1,14 @@
+[
+  {
+    "id": "gemini-1.5-flash",
+    "name": "Gemini 1.5 Flash",
+    "enabled": true,
+    "provider": "google"
+  },
+  {
+    "id": "claude-sonnet-3.5",
+    "name": "Claude Sonnet 3.5",
+    "enabled": true,
+    "provider": "anthropic"
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "Gir": {
+    "id": 1,
+    "name": "Gir",
+    "species": "Cattle",
+    "origin": "Gujarat, India",
+    "coordinates": { "lat": 21.5245, "lng": 70.4579 },
+    "milk_yield": "1200–1800 liters per lactation",
+    "description": "Gir cattle are a renowned Indian dairy breed known for their high milk yield, distinctive convex forehead, long ears, and gentle temperament. They are among the best native breeds for dairy production in tropical climates.",
+    "characteristics": [
+      "Color: Red with white patches or mottled coat",
+      "Weight: Cows 380–450 kg, Bulls 520–600 kg",
+      "Temperament: Docile and friendly",
+      "Adaptability: Excellent heat tolerance and disease resistance"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999193/Screenshot_2025-11-01_173946_uqknda.png"
+  },
+  "Sahiwal": {
+    "id": 2,
+    "name": "Sahiwal",
+    "species": "Cattle",
+    "origin": "Punjab, India and Pakistan",
+    "coordinates": { "lat": 30.9, "lng": 75.85 },
+    "milk_yield": "2000–3000 liters per lactation",
+    "description": "Sahiwal is one of the best indigenous dairy breeds in South Asia, famous for its heat tolerance, calm temperament, and high milk production. It thrives even in harsh tropical climates.",
+    "characteristics": [
+      "Color: Reddish brown with lighter shades around neck and dewlap",
+      "Weight: Cows 400–500 kg, Bulls 700–900 kg",
+      "Temperament: Calm and intelligent",
+      "Adaptability: Excellent in both tropical and subtropical regions"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999193/Screenshot_2025-11-01_173946_uqknda.png"
+  },
+  "Tharparkar": {
+    "id": 3,
+    "name": "Tharparkar",
+    "species": "Cattle",
+    "origin": "Rajasthan, India",
+    "coordinates": { "lat": 25.7895, "lng": 71.6596 },
+    "milk_yield": "1800–2600 liters per lactation",
+    "description": "Tharparkar cattle are dual-purpose animals, valued for both milk and draught work. Originating from the Thar Desert, they are highly resilient to heat and scarce water conditions.",
+    "characteristics": [
+      "Color: White to light grey",
+      "Weight: Cows 400–450 kg, Bulls 500–600 kg",
+      "Temperament: Hardy and adaptable",
+      "Adaptability: Excellent drought and heat tolerance"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999314/Screenshot_2025-11-01_174041_v8gckg.png"
+  },
+  "Red Sindhi": {
+    "id": 4,
+    "name": "Red Sindhi",
+    "species": "Cattle",
+    "origin": "Sindh Region, Pakistan and India",
+    "coordinates": { "lat": 25.3792, "lng": 68.3672 },
+    "milk_yield": "1700–2500 liters per lactation",
+    "description": "Red Sindhi cattle are well-known for their reddish coat and adaptability to tropical climates. They are consistent milk producers and are widely used for crossbreeding to improve dairy traits.",
+    "characteristics": [
+      "Color: Deep reddish brown",
+      "Weight: Cows 350–400 kg, Bulls 500–600 kg",
+      "Temperament: Gentle and alert",
+      "Adaptability: Excellent in humid and dry regions alike"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999360/Screenshot_2025-11-01_174058_a0mm4y.png"
+  },
+  "Hariana": {
+    "id": 5,
+    "name": "Hariana",
+    "species": "Cattle",
+    "origin": "Haryana, India",
+    "coordinates": { "lat": 29.0588, "lng": 76.0856 },
+    "milk_yield": "1500–2000 liters per lactation",
+    "description": "Hariana cattle are dual-purpose animals known for both milk yield and draught power. They are well adapted to the plains of North India and are used extensively for agricultural work.",
+    "characteristics": [
+      "Color: White to grey with lighter underbody",
+      "Weight: Cows 400–500 kg, Bulls 600–800 kg",
+      "Temperament: Active and strong",
+      "Adaptability: Good resistance to tropical diseases"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999400/Screenshot_2025-11-01_174120_vvuisk.png"
+  },
+  "Rathi": {
+    "id": 6,
+    "name": "Rathi",
+    "species": "Cattle",
+    "origin": "Rajasthan, India",
+    "coordinates": { "lat": 28.3, "lng": 74.6 },
+    "milk_yield": "1600–2200 liters per lactation",
+    "description": "Rathi cattle are a popular milch breed native to Rajasthan's arid regions. They are known for their consistent milk yield, resilience, and ability to thrive in harsh climates.",
+    "characteristics": [
+      "Color: Brown with white patches or mottled",
+      "Weight: Cows 400–450 kg, Bulls 550–600 kg",
+      "Temperament: Calm and efficient",
+      "Adaptability: Ideal for dry and semi-arid zones"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999436/Screenshot_2025-11-01_174141_ykyk0g.png"
+  },
+  "Ongole": {
+    "id": 7,
+    "name": "Ongole",
+    "species": "Cattle",
+    "origin": "Andhra Pradesh, India",
+    "coordinates": { "lat": 15.5057, "lng": 80.0499 },
+    "milk_yield": "1000–1200 liters per lactation",
+    "description": "Ongole cattle are a globally recognized draught breed known for their strength and endurance. They are often exported and form the base for the Brahman breed in the Americas.",
+    "characteristics": [
+      "Color: White or light grey",
+      "Weight: Cows 400–500 kg, Bulls 700–800 kg",
+      "Temperament: Energetic and alert",
+      "Adaptability: Performs well in humid coastal regions"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999466/Screenshot_2025-11-01_174158_kt959w.png"
+  },
+  "Kankrej": {
+    "id": 8,
+    "name": "Kankrej",
+    "species": "Cattle",
+    "origin": "Gujarat and Rajasthan, India",
+    "coordinates": { "lat": 23.2, "lng": 71.6 },
+    "milk_yield": "1400–1800 liters per lactation",
+    "description": "Kankrej cattle are dual-purpose animals known for both milk production and draught ability. They are characterized by their lyre-shaped horns and strong build.",
+    "characteristics": [
+      "Color: Silver-grey to iron-grey",
+      "Weight: Cows 400–500 kg, Bulls 550–700 kg",
+      "Temperament: Gentle and hardworking",
+      "Adaptability: Highly resilient to heat and stress"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999505/Screenshot_2025-11-01_174222_sng5je.png"
+  },
+  "Deoni": {
+    "id": 9,
+    "name": "Deoni",
+    "species": "Cattle",
+    "origin": "Maharashtra, India",
+    "coordinates": { "lat": 18.4075, "lng": 77.0845 },
+    "milk_yield": "1500–2000 liters per lactation",
+    "description": "Deoni is a versatile Indian milch breed found in semi-arid regions of Maharashtra. It is valued for its balanced combination of milk production and draught strength.",
+    "characteristics": [
+      "Color: White with black spots on face and body",
+      "Weight: Cows 400–500 kg, Bulls 550–650 kg",
+      "Temperament: Calm and adaptable",
+      "Adaptability: Well suited for semi-arid conditions"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999533/Screenshot_2025-11-01_174234_me0gpm.png"
+  },
+  "Khillari": {
+    "id": 10,
+    "name": "Khillari",
+    "species": "Cattle",
+    "origin": "Maharashtra, India",
+    "coordinates": { "lat": 17.6599, "lng": 74.0012 },
+    "milk_yield": "500–1000 liters per lactation",
+    "description": "Khillari cattle are known for their speed, endurance, and suitability for draught work. They are found mainly in the Satara and Solapur regions of Maharashtra.",
+    "characteristics": [
+      "Color: Greyish white to light red",
+      "Weight: Cows 350–450 kg, Bulls 500–600 kg",
+      "Temperament: Active and strong",
+      "Adaptability: Ideal for hot, dry environments"
+    ],
+    "image_url": "https://res.cloudinary.com/dvohglwfl/image/upload/v1761999557/Screenshot_2025-11-01_174246_l5zbo6.png"
+  }
+}

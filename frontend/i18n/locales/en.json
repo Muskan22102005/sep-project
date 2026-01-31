@@ -1,0 +1,222 @@
+{
+  "site": { "title": "BREED RECO" },
+  "nav": {
+    "identify": "Identify",
+    "breeds": "Breeds",
+    "dashboard": "Dashboard",
+    "contact": "Contact",
+    "admin": "Admin",
+    "login": "Log in",
+    "profile": "Profile",
+    "sign_out": "Sign out"
+  },
+  "hero": { "title": "CATTLE BREED RECOGNIZER", "sub": "IMAGE BASED BREED RECOGNITION SYSTEM FOR INDIAN CATTLE AND BUFFALO BREEDS" },
+  "actions": { "identify": "Identify Breed", "browse": "Browse Breeds", "history": "History", "capture": "Capture (mobile)", "upload": "Upload Photo" },
+  "predictions": { "title": "Predictions", "no_predictions": "No predictions returned.", "suggest_correction": "Suggest Correction" },
+  "browse": { "title": "Browse Breeds", "origin": "Origin", "species": "Species", "traits": "Traits / Milk" },
+  "history": { "title": "History", "clear_confirm": "Clear history?", "no_history": "No recent searches." },
+  "upload": { "tip": "Tip: take clear side/front photos; ensure the animal is fully visible.", "failed": "Failed to fetch", "uploading": "Uploading..." },
+  "dashboard": {
+    "title": "Field Worker Dashboard",
+    "welcome": "Welcome back",
+    "logout": "Logout",
+    "stats": {
+      "total": "Total Identifications",
+      "high_confidence": "High Confidence",
+      "this_week": "This Week",
+      "last_24h": "Last 24h",
+      "max_confidence": "Highest Confidence"
+    },
+    "upload": {
+      "title": "Upload New Animal",
+      "choose": "Choose Image",
+      "button": "Upload & Identify",
+      "uploading": "Uploading...",
+      "hint": "Upload clear images for best results",
+      "success": "Image uploaded and analyzed successfully!",
+      "failed": "Upload failed"
+    },
+    "recent": {
+      "title": "Recent Identifications",
+      "no_data": "No identifications yet. Upload your first image!",
+      "confidence": "Confidence",
+      "unknown": "Unknown"
+    },
+    "quick_actions": {
+      "title": "Quick Actions",
+      "identify": "Identify Breed",
+      "browse": "Browse Database",
+      "history": "Full History",
+      "profile": "Profile Settings"
+    },
+    "loading": "Loading dashboard..."
+  },
+  "profile": {
+    "title": "Profile",
+    "upload_avatar": "Upload avatar",
+    "uploading": "Uploading...",
+    "choose_image": "Please choose an image",
+    "updated": "Avatar updated",
+    "no_image": "No image"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Log in or sign up to get smarter responses, upload files and images, and more.",
+    "google": "Continue with Google",
+    "new_user": "New user?",
+    "auto_create": "No problem! Clicking \"Continue with Google\" will automatically create your account.",
+    "stay_out": "Stay logged out",
+    "errors": {
+      "oauth_callback": "OAuth callback failed — this usually means the provider redirect URI is not configured correctly. Ensure the Google OAuth Redirect URI is set to: http://localhost:3010/api/auth/callback/google",
+      "oauth_signin": "Error signing in with OAuth provider. Check provider configuration and client ID/secret.",
+      "oauth_create": "Unable to create account from OAuth response.",
+      "configuration": "Authentication provider misconfigured. Check your environment variables (GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET) and restart the dev server.",
+      "access_denied": "Access was denied. You may have cancelled the sign-in or the provider blocked the request.",
+      "not_configured": "Google sign-in is not configured. Please check your environment variables in .env.local file."
+    }
+  },
+  "register": {
+    "title": "Register",
+    "name": "Name",
+    "phone": "Phone or Username",
+    "password": "Password",
+    "button": "Register",
+    "registering": "Registering...",
+    "failed": "Register failed"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "tabs": {
+      "breeds": "Manage Breeds",
+      "users": "Manage Users",
+      "messages": "Messages",
+      "add": "Add New Breed",
+      "tools": "Admin Tools"
+    },
+    "breeds": {
+      "heading": "Breed Database",
+      "name": "Name",
+      "species": "Species",
+      "origin": "Origin",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirm_delete": "Are you sure you want to delete this breed?"
+    },
+    "users": {
+      "heading": "User Management",
+      "username": "Username",
+      "role": "Role",
+      "access": "Access",
+      "created": "Created",
+      "actions": "Actions",
+      "grant_access": "Grant Access",
+      "deny_access": "Deny Access",
+      "delete": "Delete",
+      "confirm_delete": "Are you sure you want to delete user \"{{username}}\"?",
+      "no_users": "No users found or access denied."
+    },
+    "messages": {
+      "heading": "Contact Messages",
+      "no_messages": "No messages yet.",
+      "subject": "No subject"
+    },
+    "form": {
+      "heading_add": "Add New Breed",
+      "heading_edit": "Edit Breed",
+      "name": "Name *",
+      "species": "Species *",
+      "select_species": "Select Species",
+      "cattle": "Cattle",
+      "buffalo": "Buffalo",
+      "origin_region": "Origin Region",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "traits": "Traits / Description",
+      "image_url": "Image URL",
+      "add_breed": "Add Breed",
+      "update_breed": "Update Breed",
+      "cancel": "Cancel",
+      "success": "Breed saved successfully!",
+      "error": "Failed to save breed"
+    },
+    "tools": {
+      "heading": "Admin Tools",
+      "update_title": "Update Breed Database",
+      "update_desc": "Trigger a background update of the breed database from Wikipedia and other sources.",
+      "trigger_update": "Trigger Database Update",
+      "fetch_title": "Fetch Breeds from Wikipedia",
+      "fetch_desc": "Fetch and store breed information from Wikipedia into the database.",
+      "fetch_button": "Fetch from Wikipedia",
+      "fetch_confirm": "This will fetch breeds from Wikipedia. Continue?",
+      "stats_title": "Database Statistics",
+      "stats_desc": "Current database contains",
+      "refresh": "Refresh Statistics"
+    }
+  },
+  "identify": {
+    "hero": {
+      "title": "Cattle & Buffalo Breed Recognition System",
+      "subtitle": "Recognize the breed"
+    },
+    "upload": {
+      "drop_here": "Drop Image Here",
+      "click_to_upload": "or click to upload",
+      "clear": "Clear"
+    },
+    "camera": {
+      "human_detected_overlay": "HUMAN DETECTED PLEASE TRY AGAIN",
+      "capture_photo": "Capture Photo",
+      "cancel": "Cancel",
+      "access_denied": "Could not access camera"
+    },
+    "model": {
+      "label": "CNN Checkpoint:",
+      "best": "best.pth (Recommended)",
+      "resnet": "ResNet50",
+      "densenet": "DenseNet"
+    },
+    "actions": {
+      "identify": "Identify Breed",
+      "processing": "Processing...",
+      "capture_mobile": "Capture (mobile)",
+      "save": "Save Identification",
+      "identify_another": "Identify Another Breed"
+    },
+    "errors": {
+      "select_image_first": "Please select or capture an image first",
+      "human_detected": "HUMAN DETECTED PLEASE TRY AGAIN",
+      "identification_failed": "Identification failed",
+      "failed_to_identify": "Failed to identify breed",
+      "login_to_save": "Please log in to save identifications",
+      "save_failed": "Save failed:",
+      "save_error": "Error saving identification:",
+      "face_detected": "Human face detected! Please upload an image of a cattle or buffalo animal only."
+    },
+    "instructions": {
+      "title": "Instructions:",
+      "item1": "Upload a clear photo of a cattle or buffalo",
+      "item2": "Select the CNN model from dropdown",
+      "item3": "Click \"Identify Breed\" to analyze",
+      "item4": "View results on the interactive map"
+    },
+    "face_warning": {
+      "title": "Human Face Detected",
+      "message": "Please upload an image of a cattle or buffalo animal instead of a human face."
+    },
+    "result": {
+      "species": "Species:",
+      "origin": "Origin:",
+      "milk_yield": "Milk Yield:",
+      "characteristics": "Characteristics:"
+    },
+    "empty": {
+      "title": "Upload an image to see the breed origin on the map",
+      "subtitle": "The map will show the geographic location of the identified breed"
+    },
+    "extract": {
+      "not_specified": "Not specified",
+      "in_characteristics": "Information available in characteristics"
+    }
+  }
+}

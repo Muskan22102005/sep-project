@@ -1,0 +1,74 @@
+﻿[
+  {
+    "name": "Gir",
+    "species": "Cattle",
+    "milk_yield_min": 10.0,
+    "milk_yield_max": 15.0,
+    "location": "Gujarat",
+    "image_url": "",
+    "description": "Gir is a famous Indian dairy cattle breed from Gujarat known for good milk production."
+  },
+  {
+    "name": "Sahiwal",
+    "species": "Cattle",
+    "milk_yield_min": 12.0,
+    "milk_yield_max": 18.0,
+    "location": "Punjab",
+    "image_url": "",
+    "description": "Sahiwal is a well-known heat-tolerant milch breed originating from the Punjab region."
+  },
+  {
+    "name": "Tharparkar",
+    "species": "Cattle",
+    "milk_yield_min": 8.0,
+    "milk_yield_max": 12.0,
+    "location": "Rajasthan",
+    "image_url": "",
+    "description": "Tharparkar is a dual-purpose breed from the Thar desert region (Rajasthan)."
+  },
+  {
+    "name": "Murrah",
+    "species": "Buffalo",
+    "milk_yield_min": 15.0,
+    "milk_yield_max": 25.0,
+    "location": "Haryana",
+    "image_url": "",
+    "description": "Murrah is a high-yielding buffalo breed widely used for dairy production."
+  },
+  {
+    "name": "Kankrej",
+    "species": "Cattle",
+    "milk_yield_min": 6.0,
+    "milk_yield_max": 10.0,
+    "location": "Gujarat",
+    "image_url": "",
+    "description": "Kankrej is a draught and milch breed from Gujarat."
+  },
+  {
+    "name": "Red Sindhi",
+    "species": "Cattle",
+    "milk_yield_min": 8.0,
+    "milk_yield_max": 12.0,
+    "location": "Sindh / Gujarat",
+    "image_url": "",
+    "description": "Red Sindhi is a milch breed originated in Sindh and now common in parts of India."
+  },
+  {
+    "name": "Ongole",
+    "species": "Cattle",
+    "milk_yield_min": 5.0,
+    "milk_yield_max": 8.0,
+    "location": "Andhra Pradesh",
+    "image_url": "",
+    "description": "Ongole is a large breed known for draught power and disease resistance."
+  },
+  {
+    "name": "Rathi",
+    "species": "Cattle",
+    "milk_yield_min": 6.0,
+    "milk_yield_max": 10.0,
+    "location": "Rajasthan",
+    "image_url": "",
+    "description": "Rathi is a breed valued for both milk and draught purposes in Rajasthan."
+  }
+]

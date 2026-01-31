@@ -1,0 +1,13 @@
+{
+  "name": "breedid-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "node ./tools/run-backend.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:all": "concurrently -k -n backend,frontend \"npm:dev:backend\" \"npm:dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
